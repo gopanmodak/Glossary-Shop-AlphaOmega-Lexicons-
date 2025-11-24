@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <title>Find Your Perfect Glossary, Instantly.</title>
+</head>
+
+<body>
+    <section>
+        <div class="offer-container" id="offer-container">
+            <h2>5% Discount on Direct Website Order.</h2>
+            <p>Use Coupon Code: " Five5% "</p>
+            <button>Shop Now</button>
+            <span id="close">X</span>
+        </div>
+    </section>
+
+    <header>
+        <nav class="navbar">
+            <div class="navLogo">
+                <strong>A</strong>lpha<b>O</b>mega <b>L</b>exicons
+            </div>
+            <div class="nav-link">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#join">About</a></li>
+                    <li><a href="#Products">Products</a></li>
+                    <li><a href="#Offers">Offers</a></li>
+                    <li><a href="#about">Contact</a></li>
+                </ul>
+            </div>
+            <div class="search-bar">
+                <select name="Products Categories" id="">
+                    <option value="">Health & Beauty</option>
+                    <option value="">Honey Nuts and Seeds</option>
+                    <option value="">Household</option>
+                    <option value="">Other Categories</option>
+                    <option value="">Home Made Spices</option>
+                    <option value="">Oil &Extracts</option>
+                    <option value="">Frozen Foods</option>
+                </select>
+                <input type="text" placeholder="Search Here">
+                <button><i class="ri-search-line"></i></button>
+            </div>
+            <div class="login-cart">
+                <div class="login">
+                    <button id="login">Sign Out</button>
+                </div>
+                <div class="cart" id="cart">
+                   <i class="ri-shopping-bag-line"></i>
+                </div>
+            </div>
+
+
+        </nav>
+
+
+    </header>
+
+    <section>
+        <div class="banner">
+
+            <img src="/images/nature-2656127_1280.jpg" alt="">
+        </div>
+        <div class="banner-text">
+
+            <div class="banner-container">
+                <div class="banner-text-box1">
+                    <div class="banner-text-box-image">
+                        <i class="ri-customer-service-2-line"></i>
+                    </div>
+                    <div class="banner-text-box-text">
+                        <h2>24/7 Support</h2>
+                        <p>We are available 24/7</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="banner-container">
+                <div class="banner-text-box2">
+                    <div class="banner-text-box-image">
+                        <i class="ri-truck-line"></i>
+                    </div>
+                    <div class="banner-text-box-text">
+                        <h2>Free Delivery</h2>
+                        <p>Free Delivery Worldwide</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="banner-container">
+                <div class="banner-text-box3">
+                    <div class="banner-text-box-image">
+                        <i class="ri-refund-2-line"></i>
+                    </div>
+                    <div class="banner-text-box-text">
+                        <h2>100% Refund</h2>
+                        <p>We Provide 100% Refund</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="banner-container">
+                <div class="banner-text-box4">
+                    <div class="banner-text-box-image">
+                        <i class="ri-wallet-line"></i>
+                    </div>
+                    <div class="banner-text-box-text">
+                        <h2>Secure Payment</h2>
+                        <p>We Ensure Secure Payment</p>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </div>
+    </section>
+
+    <section id="Offers">
+        <div class="special-container">
+            <div class="special-text">
+                <h2>Special Packages & Offers</h2>
+                <button>All Packages</button>
+            </div>
+            <div class="slider">
+                <div class="slider-images" id="sliderImages">
+                    <img src="/images/slider-1.jpeg"
+                        class="sliderImageSlide">
+                    <img src="/images/slider-2.jpeg"
+                        class="sliderImageSlide">
+                    <img src="/images/slider-3.jpg"
+                        class="sliderImageSlide">
+                    <img src="/images/slider-4.jpg"
+                        class="sliderImageSlide">
+                    <img src="/images/slider-5.jpeg"
+                        class="sliderImageSlide">
+                    
+            
+
+                </div>
+
+                <button class="leftBtn" onclick="goLeft()"><i class="ri-arrow-left-line"></i></button>
+                <button class="rightBtn" onclick="goRight()"><i class="ri-arrow-right-line"></i></button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+        <div class="category">
+            <h2>Shop By Category</h2>
+            <div class="category-slider-wrapper">
+                <button class="cat-leftBtn" onclick="categoryGoLeft()"><i class="ri-arrow-left-line"></i></button>
+                <div class="category-slider" id="categorySlider">
+                    <div class="category-slider-img">
+                        <img src="/images/fruit.svg" alt="">
+                        <p>Grocery</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Farmer-bro.svg" alt="">
+                        <p>Household</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Content creator-bro.svg" alt="">
+                        <p>Health & Beauty</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/healthy food-bro.svg" alt="">
+                        <p>Other Categories</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Honey-amico.svg" alt="">
+                        <p>Honey Nuts & Seeds</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Baker-bro.svg" alt="">
+                        <p>Bakery</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Frozen food-rafiki.svg" alt="">
+                        <p>Frozen Foods</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Fish bowl-cuate.svg" alt="">
+                        <p>Fish & Seafood</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/Baby shoes-amico.svg
+          " alt="">
+                        <p>Baby Items</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="/images/pet care-pana.svg" alt="">
+                        <p>Pet Care</p>
+                    </div>
+                    <div class="category-slider-img">
+                        <img src="images/cocktail shaker-pana.svg" alt="">
+                        <p>Beverages</p>
+                    </div>
+                </div>
+                <button class="cat-rightBtn" onclick="c()"><i class="ri-arrow-right-line"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="Products">
+        <h2>Best Selling Products</h2>
+        <div class="product-grid">
+
+
+        </div>
+        <button class="products-btn">All Products</button>
+    </section>
+
+    <section id="join">
+
+        <div class="join">
+
+
+            <div class="join-text">
+                <h2>Join in our Social Medias</h2>
+                <div class="join-icon">
+                    <i class="ri-facebook-circle-line"></i>
+                    <i class="ri-instagram-line"></i>
+                    <i class="ri-youtube-fill"></i>
+
+                </div>
+
+            </div>
+            <img src="/images/footer-image.png" alt="">
+        </div>
+    </section>
+
+    <footer class="footer" id="about">
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>AlphaOmega Lexicons</h3>
+                <p>Your trusted online store for fresh groceries, daily essentials, and organic products.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#Products">Shop</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#join">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#"><i class="ri-facebook-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-fill"></i></a>
+                    <a href="#"><i class="ri-twitter-x-fill"></i></a>
+                    <a href="#"><i class="ri-youtube-fill"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 AlphaOmega Lexicons Grocery. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <section>
+        <div class="cart-model" id="cart-model">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button id="cart-close">x</button>
+
+
+            </div>
+
+            <div class="cart-total">
+                <p>Total Items: <span id="total-items">0</span></p>
+                <p>Total Price: <span id="total-price">$0</span></p>
+            </div>
+            <button>Checkout</button>
+
+        </div>
+    </section>
+
+
+    <script src="/javaScript.js"></script>
+    <script src="/products.js"></script>
+</body>
+
+</html>
